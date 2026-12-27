@@ -13,7 +13,7 @@ Project được tạo theo kiến trúc PlatformIO + Arduino, với các lớp:
 
 ## Phần cứng
 
-- ESP32-WROOM-32 (ESP32 Dev Module).
+- ESP32-S3 DevKitC-1.
 - BME280: áp suất, nhiệt độ, độ ẩm.
 - BMI323: accelerometer và gyroscope.
 - GY271: module từ kế thông thường dùng chip QMC5883L.

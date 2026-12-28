@@ -3,10 +3,6 @@ bin-debug/
 bin-release/
 [Oo]bj/
 [Bb]in/
-**/.pio/
-**/.vscode/
-**/.pioenvs/
-**/.piolibdeps/
 
 # Other files and folders
 .settings/

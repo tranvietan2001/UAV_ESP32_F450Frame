@@ -1,0 +1,9 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define I2C_SDA_PIN 21
+#define I2C_SCL_PIN 20
+#define I2C_FREQUENCY 100000UL
+#define I2C_SCAN_INTERVAL_MS 5000UL
+
+#endif
